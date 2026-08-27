@@ -1,32 +1,45 @@
-<canvas id="heart-canvas"></canvas>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jack and Cristina's Date Night</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
-<div class="card">
-  <h1>Date Night Generator</h1>
-  <p>Jack and Cristina go on a date!</p>
-  
-  <div class="filter-group">
-    <label for="category-filter">Category:</label>
-    <select id="category-filter">
-      <option value="All">All Categories</option>
-      <option value="Active">Active</option>
-      <option value="Indoors">Indoors</option>
-      <option value="Outdoors">Outdoors</option>
-      <option value="Food & Drink">Food & Drink</option>
-      <option value="Learning">Learning / Creative</option>
-    </select>
+  <canvas id="heart-canvas"></canvas>
+
+  <div class="card">
+    <h1>Jack and Cristina go on a date!</h1>
+    
+    <div class="filter-group">
+      <label for="category-filter">Category:</label>
+      <select id="category-filter">
+        <option value="All">All Categories</option>
+        <option value="Active">Active</option>
+        <option value="Indoors">Indoors</option>
+        <option value="Outdoors">Outdoors</option>
+        <option value="Food & Drink">Food & Drink</option>
+        <option value="Learning">Learning / Creative</option>
+      </select>
+    </div>
+
+    <div id="idea-display" class="idea-box">Click the button to get an idea!</div>
+    
+    <div class="action-buttons">
+      <button id="generate-btn">Pick a Date Idea</button>
+      <button id="mark-done-btn" class="hidden">Done This!</button>
+    </div>
+
+    <hr>
+
+    <details>
+      <summary>Completed Dates (<span id="history-count">0</span>)</summary>
+      <ul id="history-list"></ul>
+    </details>
   </div>
 
-  <div id="idea-display" class="idea-box">Click the button!</div>
-  
-  <div class="action-buttons">
-    <button id="generate-btn">Pick a Date Idea</button>
-    <button id="mark-done-btn" class="hidden">Done This!</button>
-  </div>
-
-  <hr>
-
-  <details>
-    <summary>Completed Dates (<span id="history-count">0</span>)</summary>
-    <ul id="history-list"></ul>
-  </details>
-</div>
+  <script src="script.js"></script>
+</body>
+</html>
